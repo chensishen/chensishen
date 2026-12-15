@@ -60,18 +60,31 @@ def replace_chunk(content: str, marker: str, chunk: str, inline: bool = False) -
     return pattern.sub(lambda _: replacement, content)
 
 
+def _display_width(text: str) -> int:
+    """Estimate terminal/UI display width (CJK wide chars count as 2)."""
+    return sum(2 if ord(ch) > 0x2E7F else 1 for ch in text)
+
+
 def truncate_text(text: str, max_len: int = TITLE_MAX_LEN) -> str:
-    """Normalize whitespace and truncate long titles cleanly."""
+    """Normalize whitespace and truncate long titles cleanly by display width."""
     normalized = re.sub(r"\s+", " ", (text or "")).strip()
-    if len(normalized) <= max_len:
+    if _display_width(normalized) <= max_len:
         return normalized
     if max_len <= 3:
         return normalized[:max_len]
-    cut = normalized[: max_len - 3]
-    # Avoid cutting mid-word for ASCII text when a word boundary is nearby.
-    if " " in cut and cut[-1].isascii() and normalized[len(cut)].isascii():
+    budget = max_len - 3
+    chars: list[str] = []
+    used = 0
+    for ch in normalized:
+        w = 2 if ord(ch) > 0x2E7F else 1
+        if used + w > budget:
+            break
+        chars.append(ch)
+        used += w
+    cut = "".join(chars)
+    if " " in cut and len(cut) < len(normalized) and cut[-1].isascii() and normalized[len(cut)].isascii():
         spaced = cut.rsplit(" ", 1)[0]
-        if len(spaced) >= max_len // 2:
+        if _display_width(spaced) >= budget // 2:
             cut = spaced
     return f"{cut.rstrip(' ,.-:')}..."
 
@@ -192,7 +205,7 @@ def fetch_recent_updates(
         updates.append(
             {
                 "repo": name,
-                "summary": truncate_text(summary_source, 30),
+                "summary": truncate_text(summary_source, 24),
                 "url": repo["html_url"],
                 "date": date_str,
             }

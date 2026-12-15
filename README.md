@@ -17,7 +17,7 @@ My projects: [RouteFence](https://github.com/chensishen/RouteFence) enforces fai
 **Recent Updates**
 
 <!-- recent_updates starts -->
-• [RouteFence](https://github.com/chensishen/RouteFence) · macOS 应用级不可回退专属代理线路围栏 - 2026-12-09<br>• [RouteGuard](https://github.com/chensishen/RouteGuard) · macOS 强制指定应用走 WireGuard 专属线... - 2026-12-03<br>• [animal-expert-system](https://github.com/chensishen/animal-expert-system) · feat: add production-rule... - 2026-12-02<br>• [travel-harness](https://github.com/chensishen/travel-harness) · Source-grounded cultural... - 2026-11-23<br>• [cookbuddy](https://github.com/chensishen/cookbuddy) · CookBuddy 菜谱 RAG Agent - 2026-11-23<br>• [mvp-handoff-prd](https://github.com/chensishen/mvp-handoff-prd) · A source-traceable MVP... - 2026-09-22
+• [RouteFence](https://github.com/chensishen/RouteFence) · macOS 应用级不可回退... - 2026-12-09<br>• [RouteGuard](https://github.com/chensishen/RouteGuard) · macOS 强制指定应用走... - 2026-12-03<br>• [animal-expert-system](https://github.com/chensishen/animal-expert-system) · feat: add production... - 2026-12-02<br>• [travel-harness](https://github.com/chensishen/travel-harness) · Source-grounded... - 2026-11-23<br>• [cookbuddy](https://github.com/chensishen/cookbuddy) · CookBuddy 菜谱 RAG Agent - 2026-11-23<br>• [mvp-handoff-prd](https://github.com/chensishen/mvp-handoff-prd) · A source-traceable... - 2026-09-22
 <!-- recent_updates ends -->
 </td>
 </tr>
