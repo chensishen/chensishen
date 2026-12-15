@@ -1,6 +1,14 @@
-👋 Hey World! I'm **chensishen**, a Product Engineer building macOS system utilities & AI-native workflows. **Creator of [RouteFence](https://github.com/chensishen/RouteFence) | [RouteGuard](https://github.com/chensishen/RouteGuard) | [TravelHarness](https://github.com/chensishen/travel-harness) | [CookBuddy](https://github.com/chensishen/cookbuddy) | [MVP Handoff PRD](https://github.com/chensishen/mvp-handoff-prd)** with Rust, Swift, Python & TypeScript. <!-- github_stats starts -->27 public repos · 22 original projects<!-- github_stats ends -->.
+👋 Hey, I'm **chensishen**, a Product Engineer building macOS system utilities and AI-native workflows in Rust, Swift, Python & TypeScript. <!-- github_stats starts -->28 public repos · 22 original projects<!-- github_stats ends -->
 
-My projects: [RouteFence](https://github.com/chensishen/RouteFence) enforces fail-closed per-app proxy routing on macOS & Windows, [RouteGuard](https://github.com/chensishen/RouteGuard) binds designated macOS apps to WireGuard, [TravelHarness](https://github.com/chensishen/travel-harness) automates source-grounded cultural travel research, [CookBuddy](https://github.com/chensishen/cookbuddy) is a recipe RAG agent, [MVP Handoff PRD](https://github.com/chensishen/mvp-handoff-prd) provides a source-traceable engineering handoff skill for Codex, and [Subtitle Intensive Reader](https://github.com/chensishen/subtitle-intensive-reader_new) turns video subtitles into a language study workflow.
+![Rust](https://img.shields.io/badge/Rust-%23000000?style=flat-square&logo=rust&logoColor=E34F26) ![Swift](https://img.shields.io/badge/Swift-%23000000?style=flat-square&logo=swift&logoColor=F05138) ![Python](https://img.shields.io/badge/Python-%23000000?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-%23000000?style=flat-square&logo=typescript&logoColor=3178C6) ![C++](https://img.shields.io/badge/C%2B%2B-%23000000?style=flat-square&logo=c%2B%2B&logoColor=00599C) ![macOS Systems](https://img.shields.io/badge/macOS%20Systems-%23000000?style=flat-square&logo=apple&logoColor=white) ![LLM / RAG](https://img.shields.io/badge/LLM%20%2F%20RAG-%23000000?style=flat-square) ![ML / NLP](https://img.shields.io/badge/ML%20%2F%20NLP-%23000000?style=flat-square)
+
+## 优势 / Strengths
+
+**macOS 系统级工具 · Rust / Swift** — fail-closed 的应用级网络围栏，让指定应用只走专属线路：[RouteFence](https://github.com/chensishen/RouteFence)（macOS + Windows 上不可回退的按应用代理路由）、[RouteGuard](https://github.com/chensishen/RouteGuard)（强制指定应用走 WireGuard，VPN 断开即阻断直连）
+
+**AI-native 工作流 · Python / TypeScript** — 本地优先、结果可溯源的 LLM 应用：[paperbridge](https://github.com/chensishen/paperbridge)（证据可验证的英文论文阅读工作区）、[travel-harness](https://github.com/chensishen/travel-harness)（source-grounded 文化旅行研究与文档生成）、[cookbuddy](https://github.com/chensishen/cookbuddy)（菜谱 RAG Agent）、[mvp-handoff-prd](https://github.com/chensishen/mvp-handoff-prd)（可溯源 MVP 审计与工程交接的 Codex skill）、[Subtitle-Intensive-Reader](https://github.com/chensishen/Subtitle-Intensive-Reader)（[字幕精读](https://subtitle-intensive-reader.vercel.app)，TypeScript 本地 Web 应用）、[animal-expert-system](https://github.com/chensishen/animal-expert-system)（产生式规则专家系统，正向/反向推理）
+
+**机器学习 / NLP 基础 · Python / C++** — 从零实现常用算法：[my_skearn](https://github.com/chensishen/my_skearn)、[machinelearning](https://github.com/chensishen/machinelearning)（SVM、EM、CRF、HMM、聚类、AdaBoost）、[NLP](https://github.com/chensishen/NLP)（Seq2Seq、Transformer、BERT）、[my_pytorch](https://github.com/chensishen/my_pytorch)、[2022-hw](https://github.com/chensishen/2022-hw)（GAN、BERT、RL、可解释 AI、对抗攻击）、[algorithm_design](https://github.com/chensishen/algorithm_design)
 
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr>
@@ -17,7 +25,7 @@ My projects: [RouteFence](https://github.com/chensishen/RouteFence) enforces fai
 **Recent Updates**
 
 <!-- recent_updates starts -->
-• [RouteFence](https://github.com/chensishen/RouteFence) · macOS 应用级不可回退... - 2026-12-09<br>• [RouteGuard](https://github.com/chensishen/RouteGuard) · macOS 强制指定应用走... - 2026-12-03<br>• [animal-expert-system](https://github.com/chensishen/animal-expert-system) · feat: add production... - 2026-12-02<br>• [travel-harness](https://github.com/chensishen/travel-harness) · Source-grounded... - 2026-11-23<br>• [cookbuddy](https://github.com/chensishen/cookbuddy) · CookBuddy 菜谱 RAG Agent - 2026-11-23<br>• [mvp-handoff-prd](https://github.com/chensishen/mvp-handoff-prd) · A source-traceable... - 2026-09-22
+• [Subtitle-Intensive-Reader](https://github.com/chensishen/Subtitle-Intensive-Reader) · 字幕精读：导入音视频... - 2026-12-15<br>• [SVM](https://github.com/chensishen/SVM) · 支持向量机（SVM）学习... - 2026-12-15<br>• [machinelearning](https://github.com/chensishen/machinelearning) · 机器学习算法学习笔记... - 2026-12-15<br>• [my_pytorch](https://github.com/chensishen/my_pytorch) · PyTorch 深度学习入门... - 2026-12-15<br>• [my_cnn](https://github.com/chensishen/my_cnn) · 卷积神经网络（CNN）课... - 2026-12-15<br>• [my_RNN](https://github.com/chensishen/my_RNN) · 循环神经网络（RNN）原... - 2026-12-15
 <!-- recent_updates ends -->
 </td>
 </tr>
