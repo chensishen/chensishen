@@ -25,7 +25,7 @@
 **Recent Updates**
 
 <!-- recent_updates starts -->
-• [Subtitle-Intensive-Reader](https://github.com/chensishen/Subtitle-Intensive-Reader) · 字幕精读：导入音视频... - 2026-12-15<br>• [SVM](https://github.com/chensishen/SVM) · 支持向量机（SVM）学习... - 2026-12-15<br>• [machinelearning](https://github.com/chensishen/machinelearning) · 机器学习算法学习笔记... - 2026-12-15<br>• [my_pytorch](https://github.com/chensishen/my_pytorch) · PyTorch 深度学习入门... - 2026-12-15<br>• [my_cnn](https://github.com/chensishen/my_cnn) · 卷积神经网络（CNN）课... - 2026-12-15<br>• [my_RNN](https://github.com/chensishen/my_RNN) · 循环神经网络（RNN）原... - 2026-12-15
+• [paperbridge](https://github.com/chensishen/paperbridge) · Local-first... - 2026-12-18<br>• [Subtitle-Intensive-Reader](https://github.com/chensishen/Subtitle-Intensive-Reader) · 字幕精读：导入音视频... - 2026-12-15<br>• [SVM](https://github.com/chensishen/SVM) · 支持向量机（SVM）学习... - 2026-12-15<br>• [machinelearning](https://github.com/chensishen/machinelearning) · 机器学习算法学习笔记... - 2026-12-15<br>• [my_pytorch](https://github.com/chensishen/my_pytorch) · PyTorch 深度学习入门... - 2026-12-15<br>• [my_cnn](https://github.com/chensishen/my_cnn) · 卷积神经网络（CNN）课... - 2026-12-15
 <!-- recent_updates ends -->
 </td>
 </tr>
