@@ -1,4 +1,4 @@
-👋 Hey, I'm **chensishen**, a Product Engineer building macOS system utilities and AI-native workflows in Rust, Swift, Python & TypeScript. <!-- github_stats starts -->28 public repos · 22 original projects<!-- github_stats ends -->
+👋 Hey, I'm **chensishen**, a Product Engineer building macOS system utilities and AI-native workflows in Rust, Swift, Python & TypeScript. <!-- github_stats starts -->29 public repos · 23 original projects<!-- github_stats ends -->
 
 ![Rust](https://img.shields.io/badge/Rust-%23000000?style=flat-square&logo=rust&logoColor=E34F26) ![Swift](https://img.shields.io/badge/Swift-%23000000?style=flat-square&logo=swift&logoColor=F05138) ![Python](https://img.shields.io/badge/Python-%23000000?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-%23000000?style=flat-square&logo=typescript&logoColor=3178C6) ![C++](https://img.shields.io/badge/C%2B%2B-%23000000?style=flat-square&logo=c%2B%2B&logoColor=00599C) ![macOS Systems](https://img.shields.io/badge/macOS%20Systems-%23000000?style=flat-square&logo=apple&logoColor=white) ![LLM / RAG](https://img.shields.io/badge/LLM%20%2F%20RAG-%23000000?style=flat-square) ![ML / NLP](https://img.shields.io/badge/ML%20%2F%20NLP-%23000000?style=flat-square)
 
@@ -25,7 +25,7 @@
 **Recent Updates**
 
 <!-- recent_updates starts -->
-• [paperbridge](https://github.com/chensishen/paperbridge) · Local-first... - 2026-12-20<br>• [Subtitle-Intensive-Reader](https://github.com/chensishen/Subtitle-Intensive-Reader) · 字幕精读：导入音视频... - 2026-12-15<br>• [SVM](https://github.com/chensishen/SVM) · 支持向量机（SVM）学习... - 2026-12-15<br>• [machinelearning](https://github.com/chensishen/machinelearning) · 机器学习算法学习笔记... - 2026-12-15<br>• [my_pytorch](https://github.com/chensishen/my_pytorch) · PyTorch 深度学习入门... - 2026-12-15<br>• [my_cnn](https://github.com/chensishen/my_cnn) · 卷积神经网络（CNN）课... - 2026-12-15
+• [Subtitle-Intensive-Reader](https://github.com/chensishen/Subtitle-Intensive-Reader) · 音视频字幕精读应用：... - 2026-12-28<br>• [subtitle-intensive-reader_new](https://github.com/chensishen/subtitle-intensive-reader_new) · 音视频字幕精读应用（... - 2026-12-28<br>• [paperbridge](https://github.com/chensishen/paperbridge) · Local-first... - 2026-12-20<br>• [SVM](https://github.com/chensishen/SVM) · 支持向量机（SVM）学习... - 2026-12-15<br>• [machinelearning](https://github.com/chensishen/machinelearning) · 机器学习算法学习笔记... - 2026-12-15<br>• [my_pytorch](https://github.com/chensishen/my_pytorch) · PyTorch 深度学习入门... - 2026-12-15
 <!-- recent_updates ends -->
 </td>
 </tr>
